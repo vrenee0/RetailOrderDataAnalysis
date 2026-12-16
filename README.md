@@ -6,10 +6,15 @@ to identify sales trends and answer business questions.
 
 ## Technologies Used
 - Python (Pandas)
+  
 - SQLAlchemy
+  
 - PostgreSQL
+  
 - DBeaver
+  
 - VS Code
+  
 - Kaggle
 
 ## Workflow
