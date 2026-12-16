@@ -22,11 +22,11 @@ VS Code.
 Used Pandas to load the data into a DataFrame and perform
 data cleaning and preparation.
 
--Handle missing values
--Remove duplicates
--Fix data types
--Rename columns
--Create calculated columns
+-Handle missing values  
+-Remove duplicates  
+-Fix data types  
+-Rename columns  
+-Create calculated columns  
 
 ### Step 3: Database Integration
 Used SQLAlchemy to transfer the cleaned DataFrame into
@@ -41,6 +41,6 @@ Develop practical experience working with Python, SQL,
 and relational databases through an end-to-end data
 analysis project.
 
-Question: What am I trying to find?
-Query: What SQL will answer it?
-Finding: What did the results actually tell me?
+Question: What am I trying to find?  
+Query: What SQL will answer it?  
+Finding: What did the results actually tell me?  
