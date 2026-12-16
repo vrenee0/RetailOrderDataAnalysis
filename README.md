@@ -34,3 +34,7 @@ and answer business questions.
 Develop practical experience working with Python, SQL,
 and relational databases through an end-to-end data
 analysis project.
+
+Question: What am I trying to find?
+Query: What SQL will answer it?
+Finding: What did the results actually tell me?
