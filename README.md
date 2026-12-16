@@ -5,17 +5,12 @@ This project explores retail order data using Python and SQL
 to identify sales trends and answer business questions.
 
 ## Technologies Used
-- Python (Pandas)
-  
-- SQLAlchemy
-  
-- PostgreSQL
-  
-- DBeaver
-  
-- VS Code
-  
-- Kaggle
+- Python (Pandas)  
+- SQLAlchemy  
+- PostgreSQL  
+- DBeaver  
+- VS Code  
+- Kaggle  
 
 ## Workflow
 
