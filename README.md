@@ -1,29 +1,36 @@
 # Retail Order Data Analysis
 
-## Project Overview
-This project focuses on analyzing retail order data to uncover
-sales trends, customer purchasing patterns, and business insights.
+## Overview
+This project explores retail order data using Python and SQL
+to identify sales trends and answer business questions.
 
-The project demonstrates an end-to-end data analysis workflow,
-from acquiring and cleaning raw data with Python to storing
-and analyzing it using PostgreSQL.
-
-## Tools & Technologies
-- Python
-- Pandas
+## Technologies Used
+- Python (Pandas)
 - SQLAlchemy
 - PostgreSQL
 - DBeaver
 - VS Code
 - Kaggle
 
-## Project Workflow
+## Workflow
 
-### 1. Data Collection
-- Obtained a retail orders dataset from Kaggle.
-- Imported the dataset into VS Code for processing.
+### Step 1: Data Collection
+Retrieved retail order data from Kaggle and imported it into
+VS Code.
 
-### 2. Data Cleaning & Preparation
-- Loaded the dataset into a Pandas DataFrame.
-- Cleaned and prepared the data for analysis.
+### Step 2: Data Cleaning
+Used Pandas to load the data into a DataFrame and perform
+data cleaning and preparation.
 
+### Step 3: Database Integration
+Used SQLAlchemy to transfer the cleaned DataFrame into
+PostgreSQL and DBeaver to access the database.
+
+### Step 4: Data Analysis
+Used SQL queries to explore the data, identify trends,
+and answer business questions.
+
+## Objective
+Develop practical experience working with Python, SQL,
+and relational databases through an end-to-end data
+analysis project.
