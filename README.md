@@ -22,6 +22,12 @@ VS Code.
 Used Pandas to load the data into a DataFrame and perform
 data cleaning and preparation.
 
+-Handle missing values
+-Remove duplicates
+-Fix data types
+-Rename columns
+-Create calculated columns
+
 ### Step 3: Database Integration
 Used SQLAlchemy to transfer the cleaned DataFrame into
 PostgreSQL and DBeaver to access the database.
